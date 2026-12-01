@@ -17,7 +17,7 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <!-- TODO 기획서 0: title의 "내 사이트 이름"을 내 사이트 이름으로 바꾸기 -->
-   <title>기획서 : Popfliix / 옷씨</title>
+   <title>기획서 : FLIMLOG / RE:PLAY </title>
    <style>
       :root {
          --deep: #1f3a68;
@@ -248,13 +248,13 @@
          <figure>
             <div class="shot">
                <div class="bar">
-                  <span>https://api.themoviedb.org/3/search/tv?api_key=KEY&query=anime&language=ko-KR</span>
+                  <span>https://api.themoviedb.org/3/discover/movie?api_key=KEY&with_genres=16&language=ko-KR&include_adult=false&include_video=false&sort_by=popularity.desc</span>
                </div>
                <img src="call.png" alt="TMDB API 호출 결과">
             </div>
             <figcaption>
                call.png : <span class="todo">
-                  애니메이션 TV 시리즈의 제목, 포스터, 줄거리 및 평점 정보 확인
+                  애니메이션 영화의 제목, 포스터, 줄거리 및 평점 정보 확인
                </span>
             </figcaption>
          </figure>
@@ -289,20 +289,20 @@
          <h2>6. 퍼뜨릴 계획과 받고 싶은 페이지</h2>
          <!-- TODO 기획서 6: 내 플러스원을 누구에게 보낼지, 왜 쓸모 있는지, 받고 싶은 페이지 아이디어 -->
          <ul>
-            <li>누구에게 : <span class="todo">날씨에 맞춰 어떤 옷을 입을까 고민하는 사람들에게</span></li>
-            <li>왜 쓸모 : <span class="todo">날씨에 맞춰서 어떤 옷을 입을지 고민하는 사람들의 고민 해결</span></li>
-            <li>받고 싶은 페이지 : <span class="todo">영화 기록장</span></li>
+            <li>누구에게 : <span class="todo">애니메이션을 좋아하고 새로운 작품을 찾아보는 것을 즐기는 사람들에게</span></li>
+            <li>왜 쓸모 : <span class="todo">다양한 애니메이션 영화의 정보와 포스터, 평점 등을 한곳에서 확인하고 취향에 맞는 작품을 쉽게 찾을 수 있기 때문</span></li>
+            <li>받고 싶은 페이지 : <span class="todo">영화 감상 후기와 별점을 기록하고 다른 사람들과 공유할 수 있는 영화 리뷰 페이지</span></li>
          </ul>
       </section>
 
       <section id="s7">
          <h2>7. 13~15주차 일정과 위험, 대안</h2>
-         <!-- TODO 기획서 7: 주차별 할 일과, 실제로 일어날 수 있는 일 ⇒ 그때 할 행동(예: 정보나루 승인이 늦으면 식약처 레시피로 바꾼다) -->
+         <!-- TODO 기획서 7: 주차별 작업 일정과 예상 문제 및 해결 방법 -->
          <ul>
-            <li>일정 : <span class="todo">13주차 기상청 예보 호출 확인, 도시 버튼과 기온, 강수확률 표시 / 14주차 옷차림 추천, 체질 설정, 일교차 안내 / 15주차 다크
-                  모드, 스타일 정리, 콘솔 오류 점검, 배포 확인</span></li>
-            <li><span class="todo">최저, 최고 기온이 없으면 ⇒ 시간별 기온에서 직접 계산한다</span></li>
-            <li><span class="todo">일정이 밀리면 ⇒ 일교차 안내는 빼고 체질 설정만 남긴다</span></li>
+            <li>일정 : <span class="todo">13주차 TMDB API 연결 및 애니메이션 영화 정보 호출 확인 / 14주차 영화 포스터, 제목, 평점 표시 및 검색 기능 구현 / 15주차
+                  디자인 정리, 반응형 화면 점검, 콘솔 오류 확인 및 사이트 배포</span></li>
+            <li><span class="todo">영화 정보나 포스터가 불러와지지 않으면 ⇒ API 주소와 키를 확인하고, 오류가 계속되면 기본 영화 정보를 직접 입력해 표시한다</span></li>
+            <li><span class="todo">검색 기능이나 추가 디자인을 줄이고, 영화 목록과 상세 정보 표시 기능을 우선 완성한다</span></li>
          </ul>
       </section>
    </div>
