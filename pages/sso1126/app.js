@@ -5,7 +5,7 @@
 const siteName = document.querySelector("#site-header .site-name");
 
 if (siteName) {
-  siteName.textContent = "RE:PLAY";
+  siteName.textContent = "ANIMOTION";
 }
 
 
