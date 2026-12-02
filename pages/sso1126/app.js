@@ -1,7 +1,5 @@
-/* =========================
-   플러스원 전용 사이트 이름
-========================= */
 
+/* 플러스원 전용 사이트 이름 */
 const siteName = document.querySelector("#site-header .site-name");
 
 if (siteName) {
@@ -23,6 +21,7 @@ const resultCount = document.getElementById("resultCount");
 const movieDialog = document.getElementById("movieDialog");
 const dialogContent = document.getElementById("dialogContent");
 const closeDialog = document.getElementById("closeDialog");
+
 
 // TMDB 이미지 주소
 const IMAGE_URL = "https://image.tmdb.org/t/p/w342";
