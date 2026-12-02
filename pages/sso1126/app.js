@@ -45,6 +45,7 @@ try {
 let currentMovies = [];
 
 // 분위기별 TMDB 장르 ID
+// 아니근데 장르 눌러도 같은 장르 나오는거는 그 작품의 키워드가 여러개라 그런거 같은데...
 const moodGenres = {
     "몽환적인": 14,
     "판타지": 14,
