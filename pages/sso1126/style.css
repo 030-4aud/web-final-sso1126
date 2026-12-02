@@ -253,19 +253,14 @@
   color: white;
 }
 
-/* =========================
-   찜 영역
-========================= */
-
+/* 찜 영역 */
 .liked-section {
   padding-top: 35px;
   border-top: 1px solid #ddd;
 }
 
-/* =========================
-   상세 정보 모달
-========================= */
 
+/* 상세 정보 모달 */
 .movie-dialog {
   width: min(500px, 90%);
   max-height: 85vh;
@@ -307,9 +302,8 @@
   color: #555;
 }
 
-/* =========================
-   반응형
-========================= */
+
+/* 반응형 */
 @media (max-width: 800px) {
   .movie-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));

@@ -59,10 +59,8 @@ const moodGenres = {
     "성장": 18
 };
 
-// =========================
-// API 영화 검색
-// =========================
 
+// API 영화 검색
 async function searchMovies(keyword) {
 
     const mood = keyword.trim();
@@ -142,10 +140,8 @@ async function searchMovies(keyword) {
     }
 }
 
-// =========================
-// 영화 카드 출력
-// =========================
 
+// 영화 카드 출력
 function renderMovies(movies, target) {
 
     target.innerHTML = "";
@@ -218,10 +214,8 @@ function renderMovies(movies, target) {
 
 }
 
-// =========================
-// 찜 목록 저장
-// =========================
 
+// 찜 목록 저장
 function saveLikedMovies() {
 
     localStorage.setItem(
@@ -231,10 +225,8 @@ function saveLikedMovies() {
 
 }
 
-// =========================
-// 찜 버튼 기능
-// =========================
 
+// 찜 버튼 기능
 document.addEventListener("click", function (event) {
 
     const likeButton = event.target.closest(".like-btn");
@@ -295,10 +287,8 @@ document.addEventListener("click", function (event) {
 
 });
 
-// =========================
-// 영화 상세 정보
-// =========================
 
+// 영화 상세 정보
 function showMovieDetail(movie) {
 
     const year = movie.release_date
@@ -334,10 +324,8 @@ function showMovieDetail(movie) {
 
 }
 
-// =========================
-// 키워드 버튼 클릭
-// =========================
 
+// 키워드 버튼 클릭
 keywordList.addEventListener("click", function (event) {
 
     const button = event.target.closest(".keyword-chip");
@@ -356,10 +344,8 @@ keywordList.addEventListener("click", function (event) {
 
 });
 
-// =========================
-// 검색창 제출
-// =========================
 
+// 검색창 제출
 searchForm.addEventListener("submit", function (event) {
 
     event.preventDefault();
@@ -375,10 +361,8 @@ searchForm.addEventListener("submit", function (event) {
 
 });
 
-// =========================
-// 상세 창 닫기
-// =========================
 
+// 상세 창 닫기
 closeDialog.addEventListener("click", function () {
     movieDialog.close();
 });
@@ -391,10 +375,8 @@ movieDialog.addEventListener("click", function (event) {
 
 });
 
-// =========================
-// 안내 문구
-// =========================
 
+// 안내 문구
 function showMessage(message) {
 
     let status = document.getElementById("status");
@@ -423,9 +405,7 @@ function clearMessage() {
 
 }
 
-// =========================
-// 첫 화면 찜 목록 표시
-// =========================
 
+// 첫 화면 찜 목록 표시
 renderMovies(likedMovies, likedResults);
 
